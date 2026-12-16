@@ -1,0 +1,15 @@
+<phpunit bootstrap="vendor/autoload.php"
+          colors="true">
+    <testsuites>
+        <testsuite name="Kalkulator Test ">
+            <directory>./tests</directory>
+        </testsuite>
+    </testsuites>
+
+    <source>
+        <include>
+            <directory suffix=".php">src</directory>
+        </include>
+    </source>
+
+</phpunit>
